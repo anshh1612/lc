@@ -51,9 +51,18 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/anshh1612/lc/tree/master/0011-container-with-most-water) |
 | [0344-reverse-string](https://github.com/anshh1612/lc/tree/master/0344-reverse-string) |
 ## String
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/anshh1612/lc/tree/master/0344-reverse-string) |
+## Array
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/anshh1612/lc/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/anshh1612/lc/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
