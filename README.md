@@ -60,9 +60,14 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/anshh1612/lc/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/anshh1612/lc/tree/master/0011-container-with-most-water) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/anshh1612/lc/tree/master/0011-container-with-most-water) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/anshh1612/lc/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
