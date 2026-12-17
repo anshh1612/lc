@@ -4,6 +4,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/anshh1612/lc/tree/master/0007-reverse-integer) |
+| [0013-roman-to-integer](https://github.com/anshh1612/lc/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/anshh1612/lc/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/anshh1612/lc/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/anshh1612/lc/tree/master/0326-power-of-three) |
@@ -56,6 +57,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/anshh1612/lc/tree/master/0013-roman-to-integer) |
 | [0344-reverse-string](https://github.com/anshh1612/lc/tree/master/0344-reverse-string) |
 ## Array
 |  |
@@ -70,4 +72,5 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/anshh1612/lc/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/anshh1612/lc/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
