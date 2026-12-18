@@ -7,6 +7,7 @@
 | [0009-palindrome-number](https://github.com/anshh1612/lc/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/anshh1612/lc/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/anshh1612/lc/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/anshh1612/lc/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/anshh1612/lc/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/anshh1612/lc/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/anshh1612/lc/tree/master/0326-power-of-three) |
@@ -76,4 +77,12 @@
 | ------- |
 | [0001-two-sum](https://github.com/anshh1612/lc/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/anshh1612/lc/tree/master/0013-roman-to-integer) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/anshh1612/lc/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/anshh1612/lc/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
