@@ -80,6 +80,7 @@
 | [0011-container-with-most-water](https://github.com/anshh1612/lc/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/anshh1612/lc/tree/master/0014-longest-common-prefix) |
 | [0066-plus-one](https://github.com/anshh1612/lc/tree/master/0066-plus-one) |
+| [0485-max-consecutive-ones](https://github.com/anshh1612/lc/tree/master/0485-max-consecutive-ones) |
 ## Greedy
 |  |
 | ------- |
