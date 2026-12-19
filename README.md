@@ -16,6 +16,7 @@
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/anshh1612/lc/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/anshh1612/lc/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/anshh1612/lc/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1903-largest-odd-number-in-string](https://github.com/anshh1612/lc/tree/master/1903-largest-odd-number-in-string) |
 | [2169-count-operations-to-obtain-zero](https://github.com/anshh1612/lc/tree/master/2169-count-operations-to-obtain-zero) |
 | [2235-add-two-integers](https://github.com/anshh1612/lc/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/anshh1612/lc/tree/master/2413-smallest-even-multiple) |
@@ -64,6 +65,7 @@
 | [0013-roman-to-integer](https://github.com/anshh1612/lc/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/anshh1612/lc/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/anshh1612/lc/tree/master/0344-reverse-string) |
+| [1903-largest-odd-number-in-string](https://github.com/anshh1612/lc/tree/master/1903-largest-odd-number-in-string) |
 ## Array
 |  |
 | ------- |
@@ -74,6 +76,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/anshh1612/lc/tree/master/0011-container-with-most-water) |
+| [1903-largest-odd-number-in-string](https://github.com/anshh1612/lc/tree/master/1903-largest-odd-number-in-string) |
 ## Hash Table
 |  |
 | ------- |
