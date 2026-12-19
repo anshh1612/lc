@@ -65,6 +65,7 @@
 | [0013-roman-to-integer](https://github.com/anshh1612/lc/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/anshh1612/lc/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/anshh1612/lc/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/anshh1612/lc/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/anshh1612/lc/tree/master/0344-reverse-string) |
 | [0796-rotate-string](https://github.com/anshh1612/lc/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/anshh1612/lc/tree/master/1903-largest-odd-number-in-string) |
@@ -85,6 +86,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/anshh1612/lc/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/anshh1612/lc/tree/master/0013-roman-to-integer) |
+| [0242-valid-anagram](https://github.com/anshh1612/lc/tree/master/0242-valid-anagram) |
 ## Binary Search
 |  |
 | ------- |
@@ -101,4 +103,8 @@
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/anshh1612/lc/tree/master/0796-rotate-string) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/anshh1612/lc/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
