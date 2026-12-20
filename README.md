@@ -10,6 +10,7 @@
 | [0069-sqrtx](https://github.com/anshh1612/lc/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/anshh1612/lc/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/anshh1612/lc/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/anshh1612/lc/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/anshh1612/lc/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/anshh1612/lc/tree/master/0342-power-of-four) |
 | [0507-perfect-number](https://github.com/anshh1612/lc/tree/master/0507-perfect-number) |
@@ -38,6 +39,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/anshh1612/lc/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/anshh1612/lc/tree/master/2413-smallest-even-multiple) |
 ## Bit Manipulation
 |  |
@@ -48,6 +50,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/anshh1612/lc/tree/master/0258-add-digits) |
 | [2169-count-operations-to-obtain-zero](https://github.com/anshh1612/lc/tree/master/2169-count-operations-to-obtain-zero) |
 | [2739-total-distance-traveled](https://github.com/anshh1612/lc/tree/master/2739-total-distance-traveled) |
 ## Recursion
