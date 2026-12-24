@@ -65,6 +65,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/anshh1612/lc/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/anshh1612/lc/tree/master/0027-remove-element) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/anshh1612/lc/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/anshh1612/lc/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/anshh1612/lc/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/anshh1612/lc/tree/master/0344-reverse-string) |
@@ -73,6 +74,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/anshh1612/lc/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/anshh1612/lc/tree/master/0014-longest-common-prefix) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/anshh1612/lc/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/anshh1612/lc/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/anshh1612/lc/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/anshh1612/lc/tree/master/0242-valid-anagram) |
@@ -118,9 +120,22 @@
 ## String Matching
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/anshh1612/lc/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0796-rotate-string](https://github.com/anshh1612/lc/tree/master/0796-rotate-string) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/anshh1612/lc/tree/master/0242-valid-anagram) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/anshh1612/lc/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/anshh1612/lc/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/anshh1612/lc/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
