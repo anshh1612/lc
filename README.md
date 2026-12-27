@@ -26,6 +26,7 @@
 | [2651-calculate-delayed-arrival-time](https://github.com/anshh1612/lc/tree/master/2651-calculate-delayed-arrival-time) |
 | [2652-sum-multiples](https://github.com/anshh1612/lc/tree/master/2652-sum-multiples) |
 | [2739-total-distance-traveled](https://github.com/anshh1612/lc/tree/master/2739-total-distance-traveled) |
+| [3894-traffic-signal-color](https://github.com/anshh1612/lc/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -54,6 +55,7 @@
 | [0258-add-digits](https://github.com/anshh1612/lc/tree/master/0258-add-digits) |
 | [2169-count-operations-to-obtain-zero](https://github.com/anshh1612/lc/tree/master/2169-count-operations-to-obtain-zero) |
 | [2739-total-distance-traveled](https://github.com/anshh1612/lc/tree/master/2739-total-distance-traveled) |
+| [3894-traffic-signal-color](https://github.com/anshh1612/lc/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -83,6 +85,7 @@
 | [0709-to-lower-case](https://github.com/anshh1612/lc/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/anshh1612/lc/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/anshh1612/lc/tree/master/1903-largest-odd-number-in-string) |
+| [3894-traffic-signal-color](https://github.com/anshh1612/lc/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
