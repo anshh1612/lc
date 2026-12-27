@@ -44,6 +44,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/anshh1612/lc/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/anshh1612/lc/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/anshh1612/lc/tree/master/0342-power-of-four) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/anshh1612/lc/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -91,6 +92,7 @@
 | [0027-remove-element](https://github.com/anshh1612/lc/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/anshh1612/lc/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/anshh1612/lc/tree/master/0066-plus-one) |
+| [0136-single-number](https://github.com/anshh1612/lc/tree/master/0136-single-number) |
 | [0283-move-zeroes](https://github.com/anshh1612/lc/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/anshh1612/lc/tree/master/0485-max-consecutive-ones) |
 ## Greedy
