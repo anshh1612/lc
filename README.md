@@ -98,6 +98,7 @@
 | [0136-single-number](https://github.com/anshh1612/lc/tree/master/0136-single-number) |
 | [0283-move-zeroes](https://github.com/anshh1612/lc/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/anshh1612/lc/tree/master/0485-max-consecutive-ones) |
+| [1672-richest-customer-wealth](https://github.com/anshh1612/lc/tree/master/1672-richest-customer-wealth) |
 ## Greedy
 |  |
 | ------- |
@@ -143,4 +144,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/anshh1612/lc/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/anshh1612/lc/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
