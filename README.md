@@ -98,6 +98,7 @@
 | [0035-search-insert-position](https://github.com/anshh1612/lc/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/anshh1612/lc/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/anshh1612/lc/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/anshh1612/lc/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/anshh1612/lc/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/anshh1612/lc/tree/master/0485-max-consecutive-ones) |
 | [1672-richest-customer-wealth](https://github.com/anshh1612/lc/tree/master/1672-richest-customer-wealth) |
@@ -111,6 +112,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/anshh1612/lc/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/anshh1612/lc/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/anshh1612/lc/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/anshh1612/lc/tree/master/0242-valid-anagram) |
 ## Binary Search
 |  |
@@ -133,6 +135,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/anshh1612/lc/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/anshh1612/lc/tree/master/0242-valid-anagram) |
 ## Z Algorithm
 |  |
@@ -150,4 +153,16 @@
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/anshh1612/lc/tree/master/1672-richest-customer-wealth) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/anshh1612/lc/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/anshh1612/lc/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/anshh1612/lc/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
