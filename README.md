@@ -9,6 +9,7 @@
 | [0066-plus-one](https://github.com/anshh1612/lc/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/anshh1612/lc/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/anshh1612/lc/tree/master/0070-climbing-stairs) |
+| [0171-excel-sheet-column-number](https://github.com/anshh1612/lc/tree/master/0171-excel-sheet-column-number) |
 | [0231-power-of-two](https://github.com/anshh1612/lc/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/anshh1612/lc/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/anshh1612/lc/tree/master/0326-power-of-three) |
@@ -80,6 +81,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/anshh1612/lc/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/anshh1612/lc/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/anshh1612/lc/tree/master/0125-valid-palindrome) |
+| [0171-excel-sheet-column-number](https://github.com/anshh1612/lc/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/anshh1612/lc/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/anshh1612/lc/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/anshh1612/lc/tree/master/0709-to-lower-case) |
